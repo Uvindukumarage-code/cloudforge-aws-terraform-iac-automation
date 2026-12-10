@@ -1,4 +1,4 @@
-# CloudForge — Modular AWS Infrastructure as Code (IaC) Automation
+#  TerraGridz — Modular AWS Infrastructure as Code (IaC) Automation
 
 ![Terraform](https://img.shields.io/badge/Terraform-1.5%2B-7B42BC?logo=terraform&logoColor=white)
 ![AWS](https://img.shields.io/badge/Cloud-AWS%20(ap--south--1)-FF9900?logo=amazonaws&logoColor=white)
@@ -128,7 +128,7 @@ cloudforge/
 ### 1. Clone the Repository
 
 ```bash
-git clone [https://github.com/UvinduKumarage-code/cloudforge.git](https://github.com/UvinduKumarage-code/cloudforge.git)
+git clone [https://github.com/UvinduKumarage-code/terragridz-aws-terraform.git](https://github.com/UvinduKumarage-code/terragridz-aws-terraform.git)
 
 cd cloudforge
 ```
