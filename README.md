@@ -1,4 +1,4 @@
-#  TerraGridz — Modular AWS Infrastructure as Code (IaC) Automation
+# TerraGridz - Modular AWS Infrastructure as Code (IaC) Automation
 
 ![Terraform](https://img.shields.io/badge/Terraform-1.5%2B-7B42BC?logo=terraform&logoColor=white)
 ![AWS](https://img.shields.io/badge/Cloud-AWS%20(ap--south--1)-FF9900?logo=amazonaws&logoColor=white)
@@ -10,11 +10,11 @@ A modular, reusable Infrastructure as Code (IaC) system built with **Terraform (
 
 ## Project Overview
 
-CloudForge provides a structured, version-controlled blueprint for provisioning isolated cloud networking, least-privilege firewall rules, and encrypted compute instances on Amazon Web Services (`ap-south-1` Mumbai).
+TerraGridz provides a structured, version-controlled blueprint for provisioning isolated cloud networking, least-privilege firewall rules, and encrypted compute instances on Amazon Web Services (`ap-south-1` Mumbai).
 
 It eliminates manual console configuration drift by separating infrastructure into reusable modules (`networking`, `security`, `compute`) and automating syntax, formatting, and validation checks on every repository push.
 
-Unlike monolithic single-file Terraform scripts that are difficult to scale across environments, CloudForge enforces clean module boundaries, parameterized variables, and zero-cost offline CI verification.
+Unlike monolithic single-file Terraform scripts that are difficult to scale across environments, TerraGridz enforces clean module boundaries, parameterized variables, and zero-cost offline CI verification.
 
 ---
 
@@ -64,7 +64,7 @@ The system separates root orchestration, input parameterization, reusable resour
 
 **2. Network Layer Construction (`modules/networking`)**
 
-Provisions the `CloudForge-VPC` (`10.0.0.0/16`), dynamically maps public and private subnets across Availability Zones, attaches an Internet Gateway, and associates public route tables.
+Provisions the `TerraGridz-VPC` (`10.0.0.0/16`), dynamically maps public and private subnets across Availability Zones, attaches an Internet Gateway, and associates public route tables.
 
 **3. Firewall & Compute Wiring (`modules/security` & `modules/compute`)**
 
@@ -195,4 +195,4 @@ GitHub: [@UvinduKumarage-code](https://github.com/UvinduKumarage-code)
 
 ---
 
-*CloudForge is a cloud infrastructure and DevOps portfolio project focused on modular Terraform architecture, least-privilege AWS networking, and automated CI validation.*
+*TerraGridz is a cloud infrastructure and DevOps portfolio project focused on modular Terraform architecture, least-privilege AWS networking, and automated CI validation.*
