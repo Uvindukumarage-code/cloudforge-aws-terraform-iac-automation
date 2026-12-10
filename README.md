@@ -91,7 +91,7 @@ Provisions the `CloudForge-VPC` (`10.0.0.0/16`), dynamically maps public and pri
 ## Project Structure
 
 ```text
-cloudforge/
+terragridz-aws-terraform/
 ├── .github/workflows/
 │   └── terraform-ci.yml      # Automated formatting, init & validation CI pipeline
 ├── modules/
@@ -130,7 +130,7 @@ cloudforge/
 ```bash
 git clone [https://github.com/UvinduKumarage-code/terragridz-aws-terraform.git](https://github.com/UvinduKumarage-code/terragridz-aws-terraform.git)
 
-cd cloudforge
+cd terragridz-aws-terraform
 ```
 
 ### 2. Initialize Terraform & Local Modules
