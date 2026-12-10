@@ -1,4 +1,4 @@
-name: "CloudForge Terraform CI"
+name: "TerraGridz Terraform CI"
 
 on:
   push:
