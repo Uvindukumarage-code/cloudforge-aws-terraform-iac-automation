@@ -7,7 +7,7 @@ variable "aws_region" {
 variable "project_name" {
   description = "Project prefix used for resource naming tags"
   type        = string
-  default     = "CloudForge"
+  default     = "TerraGridz"
 }
 
 variable "instance_type" {
